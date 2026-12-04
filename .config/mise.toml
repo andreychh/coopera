@@ -21,7 +21,7 @@ legacy_version_file = false
 "go:golang.org/x/vuln/cmd/govulncheck" = "1.10.0"
 "go:github.com/oapi-codegen/oapi-codegen/v2/cmd/oapi-codegen" = "2.8.2"
 "npm:markdownlint-cli2" = "0.24.1"
-"npm:renovate" = { version = "44.253.3", trust_policy_excludes = ["@yarnpkg/libzip@3.2.2"] }
+"npm:renovate" = { version = "45.3.2", trust_policy_excludes = ["@yarnpkg/libzip@3.2.2"] }
 "npm:squawk-cli" = "2.73.0"
 "npm:@redocly/cli" = "2.82.0"
 "pipx:reuse" = "6.3.0"
@@ -29,7 +29,7 @@ legacy_version_file = false
 "pipx:sqlfluff" = "4.5.0"
 
 # indirect
-"node" = "24.22.3"
+"node" = "26.13.1"
 "pipx" = "1.18.19"
 "python" = "3.15.2"
 "aqua:koalaman/shellcheck" = "0.11.0"
